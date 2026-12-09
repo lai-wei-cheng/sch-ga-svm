@@ -1,0 +1,48 @@
+{
+  "track": "4D_Dual_Clean_Gene",
+  "direction_match_all": {
+    "matched": 6,
+    "total": 10,
+    "binom_p": 0.376953125
+  },
+  "direction_match_male_brain": {
+    "matched": 6,
+    "total": 10,
+    "binom_p": 0.376953125
+  },
+  "directional_score": {
+    "auc": 0.49398556535685645,
+    "ci_low": 0.3640537289494788,
+    "ci_high": 0.6279270248596631,
+    "mann_whitney_p": 0.9359429806521996
+  },
+  "direct_zero_shot": {
+    "GA_SVM_Single": {
+      "auc": 0.483560545308741,
+      "ci_low": 0.3568364073777065,
+      "ci_high": 0.6207097032878909
+    },
+    "GA_SVM_Ensemble": {
+      "auc": 0.5340817963111467,
+      "ci_low": 0.40174418604651163,
+      "ci_high": 0.6672012830793906
+    },
+    "L2_Ridge": {
+      "auc": 0.6399358460304732,
+      "ci_low": 0.516439454691259,
+      "ci_high": 0.7610465116279068
+    },
+    "ElasticNet": {
+      "auc": 0.5573376102646351,
+      "ci_low": 0.4217722534081797,
+      "ci_high": 0.6880713712910986
+    }
+  },
+  "retrained_blood_cv": {
+    "mean_auc": 0.4005648148148148,
+    "sd_auc": 0.1344713278745777,
+    "null_sets": 100,
+    "null_mean_auc": 0.6397295370370369,
+    "empirical_p": 0.9801980198019802
+  }
+}

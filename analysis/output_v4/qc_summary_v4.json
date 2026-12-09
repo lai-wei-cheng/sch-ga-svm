@@ -1,0 +1,53 @@
+{
+  "GSE17612": {
+    "normalization": "affy::justRMA",
+    "n_samples": 51,
+    "n_probes": 54675,
+    "n_cases": 28,
+    "n_controls": 23,
+    "median_rma_log2": 7.17528493119643,
+    "q99_rma_log2": 11.748430096834204,
+    "neg_pH_auc_unweighted": 0.8493788819875776,
+    "neg_pH_auc_ipw_weighted": 0.6334371888094292
+  },
+  "GSE53987": {
+    "normalization": "affy::justRMA",
+    "n_samples": 34,
+    "n_probes": 54675,
+    "n_cases": 15,
+    "n_controls": 19,
+    "median_rma_log2": 5.21429066220177,
+    "q99_rma_log2": 11.529935636197111,
+    "neg_pH_auc_unweighted": 0.5719298245614035,
+    "neg_pH_auc_ipw_weighted": 0.5073868213346017
+  },
+  "GSE21138": {
+    "normalization": "affy::justRMA",
+    "n_samples": 59,
+    "n_probes": 54675,
+    "n_cases": 30,
+    "n_controls": 29,
+    "median_rma_log2": 5.78508470251457,
+    "q99_rma_log2": 11.76945312781618,
+    "neg_pH_auc_unweighted": 0.5988505747126437,
+    "neg_pH_auc_ipw_weighted": 0.5155774111398789
+  },
+  "GSE27383": {
+    "normalization": "affy::justRMA",
+    "n_samples": 72,
+    "n_probes": 54675,
+    "n_cases": 43,
+    "n_controls": 29,
+    "median_rma_log2": 5.840434274430574,
+    "q99_rma_log2": 12.548058933833023
+  },
+  "clean_universe": {
+    "common_genes_4cohorts": 21655,
+    "annotated_coding_genes": 17865,
+    "brain_expressed_mean_ge_5_5": 16644,
+    "iqr_q25_cutoff": 0.17056968980341214,
+    "clean_brain_genes": 12483,
+    "cns_pathways_in_size_range": 646,
+    "cns_pathways_dedup_kept": 200
+  }
+}

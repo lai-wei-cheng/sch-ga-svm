@@ -1,0 +1,60 @@
+gsm,diagnosis,age,pH,PMI,sex,illness_duration,medication
+GSM528831,0,38,6.42,46.0,1.0,short duration of illness - control,NA | NA
+GSM528832,0,26,6.42,24.0,1.0,short duration of illness - control,NA | NA
+GSM528833,0,21,5.82,40.0,1.0,short duration of illness - control,NA | NA
+GSM528834,0,22,6.39,62.0,1.0,short duration of illness - control,NA | NA
+GSM528835,0,25,6.48,50.0,1.0,short duration of illness - control,NA | NA
+GSM528836,0,25,6.15,35.0,1.0,short duration of illness - control,NA | NA
+GSM528837,0,38,6.14,50.0,0.0,short duration of illness - control,NA | NA
+GSM528838,0,53,6.43,12.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528839,0,38,6.19,44.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528840,0,42,6.21,26.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528841,0,29,6.38,34.0,0.0,intermediate duration of illness - control,NA | NA
+GSM528842,0,36,6.46,42.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528843,0,48,6.0,52.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528844,0,44,6.38,44.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528845,0,34,6.46,15.5,1.0,intermediate duration of illness - control,NA | NA
+GSM528846,0,42,6.34,63.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528847,0,37,6.4,47.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528848,0,43,6.25,45.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528849,0,35,6.4,27.0,1.0,intermediate duration of illness - control,NA | NA
+GSM528850,0,38,6.28,52.0,0.0,intermediate duration of illness - control,NA | NA
+GSM528851,0,66,6.37,43.0,0.0,intermediate duration of illness - control,NA | NA
+GSM528852,0,57,6.43,27.0,1.0,long duration of illness - control,NA | NA
+GSM528853,0,68,6.06,41.0,1.0,long duration of illness - control,NA | NA
+GSM528854,0,65,6.47,20.5,1.0,long duration of illness - control,NA | NA
+GSM528855,0,50,6.43,69.0,1.0,long duration of illness - control,NA | NA
+GSM528856,0,60,6.11,27.5,1.0,long duration of illness - control,NA | NA
+GSM528857,0,72,6.21,39.0,1.0,long duration of illness - control,NA | NA
+GSM528858,0,80,6.28,55.0,0.0,long duration of illness - control,NA | NA
+GSM528859,0,65,6.56,41.0,1.0,long duration of illness - control,NA | NA
+GSM528860,1,38,6.02,50.0,1.0,short duration of illness-schizophrenia,"Haloperidol, Chlorpromazine, Clozapine | 50 mg"
+GSM528861,1,26,6.39,52.0,1.0,short duration of illness-schizophrenia,Haloperidol | 500 mg
+GSM528862,1,19,6.22,43.0,1.0,short duration of illness-schizophrenia,"Haloperidol, Risperidone, Chlorpromazine | 750 mg"
+GSM528863,1,22,6.17,37.0,1.0,short duration of illness-schizophrenia,Pimozide | 200 mg
+GSM528864,1,22,6.07,37.0,1.0,short duration of illness-schizophrenia,"Trifluoperazine, Flupenthixol | 450 mg"
+GSM528865,1,25,6.38,49.0,1.0,short duration of illness-schizophrenia,Trifluoperazine | 200 mg
+GSM528866,1,21,6.24,56.0,0.0,short duration of illness-schizophrenia,Haloperidol | NA
+GSM528867,1,36,6.28,45.0,0.0,short duration of illness-schizophrenia,Haloperidol | 160 mg
+GSM528868,1,53,6.23,25.0,1.0,intermediate duration of illness - schizophrenia,Cholorpromazine | 200 mg
+GSM528869,1,38,6.44,36.0,1.0,intermediate duration of illness - schizophrenia,Fluphenazine | 200 mg
+GSM528870,1,41,6.2,31.0,1.0,intermediate duration of illness - schizophrenia,Fluphenazine | 500 mg
+GSM528871,1,26,6.11,41.0,0.0,intermediate duration of illness - schizophrenia,Remoxipride | 750 mg
+GSM528872,1,36,6.04,38.0,1.0,intermediate duration of illness - schizophrenia,Fluphenazine | 200 mg
+GSM528873,1,46,5.83,42.0,1.0,intermediate duration of illness - schizophrenia,Haloperidol | 160 mg
+GSM528874,1,45,6.33,68.0,1.0,intermediate duration of illness - schizophrenia,Stelazine | 300
+GSM528875,1,32,6.05,17.0,1.0,intermediate duration of illness - schizophrenia,Haloperidol | 670 mg
+GSM528876,1,42,6.26,34.5,1.0,intermediate duration of illness - schizophrenia,"Fluphenthixol, Chlorpromazine | 610 mg"
+GSM528877,1,38,5.6,40.0,1.0,intermediate duration of illness - schizophrenia,Haloperidol | 160 mg
+GSM528878,1,41,6.64,52.0,1.0,intermediate duration of illness - schizophrenia,Fluphenazine | NA
+GSM528879,1,35,6.27,47.0,1.0,intermediate duration of illness - schizophrenia,Fluphenazine | 300 mg
+GSM528880,1,33,6.43,20.0,0.0,intermediate duration of illness - schizophrenia,Fluphenazine | NA
+GSM528881,1,65,6.35,50.0,0.0,intermediate duration of illness - schizophrenia,"Fluphenazine, Haloperidol | 550 mg"
+GSM528882,1,57,6.06,24.0,1.0,long duration of illness - schizophrenia,Fluphenazine | 150 mg
+GSM528883,1,65,6.57,41.0,1.0,long duration of illness - schizophrenia,Fluphenazine | 150 mg
+GSM528884,1,65,6.29,42.0,1.0,long duration of illness - schizophrenia,"Trifluphenazine, Haloperidol | 460 mg"
+GSM528885,1,55,6.1,25.0,1.0,long duration of illness - schizophrenia,Thioridazine | 400 mg
+GSM528886,1,61,6.46,37.5,1.0,long duration of illness - schizophrenia,Fluphenazine | 745 mg
+GSM528887,1,71,6.45,48.0,1.0,long duration of illness - schizophrenia,Thioridazine | 150 mg
+GSM528888,1,81,6.31,25.0,0.0,long duration of illness - schizophrenia,Trifluphenazine | 100 mg
+GSM528889,1,67,6.46,21.0,1.0,long duration of illness - schizophrenia,Fluphenazine | 75 mg

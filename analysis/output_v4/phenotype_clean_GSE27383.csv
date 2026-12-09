@@ -1,0 +1,73 @@
+gsm,diagnosis,sex,raw_text_all
+GSM677118,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A01 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677119,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A02 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677120,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A03 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677121,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A04 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677122,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A05 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677123,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A06 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677124,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A07 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677125,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A10 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677126,0,1.0,healthy control H02 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677127,0,1.0,healthy control H04 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677128,0,1.0,healthy control H05 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677129,0,1.0,healthy control H07 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677130,0,1.0,healthy control H08 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677131,0,1.0,healthy control H09 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677132,0,1.0,healthy control H10 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677133,0,1.0,healthy control H11 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677134,1,1.0,remitted schizophrenia patient  S01 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677135,1,1.0,remitted schizophrenia patient  S02 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677136,1,1.0,remitted schizophrenia patient  S03 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677137,1,1.0,remitted schizophrenia patient  S04 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677138,1,1.0,remitted schizophrenia patient  S05 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677139,1,1.0,remitted schizophrenia patient  S06 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677140,1,1.0,remitted schizophrenia patient  S07 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677141,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A08 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677142,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A09 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677143,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A11 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677144,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A12 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677145,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A13 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677146,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A15 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677147,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A16 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677148,0,1.0,healthy control H01 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677149,0,1.0,healthy control H03 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677150,0,1.0,healthy control H06 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677151,0,1.0,healthy control H12 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677152,0,1.0,healthy control H13 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677153,0,1.0,healthy control H14 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677154,0,1.0,healthy control H15 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677155,0,1.0,healthy control H17 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677156,0,1.0,healthy control H18 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677157,0,1.0,healthy control H20 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677158,0,1.0,healthy control H21 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677159,0,1.0,healthy control H22 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677160,1,1.0,remitted schizophrenia patient  S08 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677161,1,1.0,remitted schizophrenia patient  S10 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677162,1,1.0,remitted schizophrenia patient  S11 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677163,1,1.0,remitted schizophrenia patient  S14 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677164,1,1.0,remitted schizophrenia patient  S15 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677165,1,1.0,remitted schizophrenia patient  S16 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677166,1,1.0,remitted schizophrenia patient  S17 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677167,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A18 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677168,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A19 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677169,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A21 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677170,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A23 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677171,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A24 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677172,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A25 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677173,1,1.0,"acutely admitted, severely psychotic schizophrenia patient  A26 | acutely admitted, severely psychotic schizophrenia patient | cell type: PBMCs | disease state: acutely admitted, severely psychotic schizophrenia patient | gender: male"
+GSM677174,0,1.0,healthy control H19 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677175,0,1.0,healthy control H23 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677176,0,1.0,healthy control H24 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677177,0,1.0,healthy control H25 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677178,0,1.0,healthy control H26 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677179,0,1.0,healthy control H27 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677180,0,1.0,healthy control H28_2 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677181,0,1.0,healthy control H29 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677182,0,1.0,healthy control H30 | healthy control | cell type: PBMCs | disease state: healthy control | gender: male
+GSM677183,1,1.0,remitted schizophrenia patient  S09 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677184,1,1.0,remitted schizophrenia patient  S13 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677185,1,1.0,remitted schizophrenia patient  S18 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677186,1,1.0,remitted schizophrenia patient  S19 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677187,1,1.0,remitted schizophrenia patient  S20 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677188,1,1.0,remitted schizophrenia patient  S21 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male
+GSM677189,1,1.0,remitted schizophrenia patient  S22 | remitted schizophrenia patient | cell type: PBMCs | disease state: remitted schizophrenia patient | gender: male

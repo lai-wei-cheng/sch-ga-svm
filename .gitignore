@@ -1,0 +1,5 @@
+__pycache__/
+*.zip
+*.CEL
+*.CEL.gz
+*_RAW.tar

@@ -1,0 +1,221 @@
+{
+  "track": "4B_Single_Clean_Gene",
+  "is_dual": false,
+  "nested_cv": {
+    "n_folds": 25,
+    "ga_outer_auc_mean": 0.4451333333333334,
+    "ga_outer_auc_sd": 0.13923561166438547,
+    "max_feature_freq": 0.4,
+    "final_n_features": 10,
+    "final_C_ga": 0.005,
+    "ridge_outer_auc_mean": 0.47173333333333334,
+    "ridge_outer_auc_sd": 0.15995476791198748,
+    "full_ridge_C": 0.01,
+    "enet_outer_auc_mean": 0.49673333333333325,
+    "enet_outer_auc_sd": 0.16436710831640342,
+    "full_enet_C": 0.5
+  },
+  "gse21138": {
+    "GA_SVM_Single": {
+      "auc": 0.45977011494252873,
+      "ci_low": 0.306896551724138,
+      "ci_high": 0.6103735632183906,
+      "sensitivity_at_0": 0.8666666666666667,
+      "specificity_at_0": 0.13793103448275862,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 0.9256579341480362,
+        "or_ci_low": 0.5348784067165827,
+        "or_ci_high": 1.6019390580955484,
+        "p_value": 0.7825035384196533,
+        "note": "converged"
+      }
+    },
+    "GA_SVM_Ensemble": {
+      "auc": 0.4367816091954023,
+      "ci_low": 0.2885057471264368,
+      "ci_high": 0.5850862068965516,
+      "sensitivity_at_0": 0.4666666666666667,
+      "specificity_at_0": 0.4482758620689655,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 0.9268070699038503,
+        "or_ci_low": 0.5234449394977361,
+        "or_ci_high": 1.6409965595387623,
+        "p_value": 0.7942764360121667,
+        "note": "converged"
+      }
+    },
+    "L2_Ridge": {
+      "auc": 0.4655172413793104,
+      "ci_low": 0.31149425287356325,
+      "ci_high": 0.6184195402298849,
+      "sensitivity_at_0": 0.5666666666666667,
+      "specificity_at_0": 0.3793103448275862,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 0.8774247684791792,
+        "or_ci_low": 0.4937535165360619,
+        "or_ci_high": 1.5592278303996898,
+        "p_value": 0.6557693519637018,
+        "note": "converged"
+      }
+    },
+    "ElasticNet": {
+      "auc": 0.5666666666666667,
+      "ci_low": 0.41379310344827597,
+      "ci_high": 0.7114942528735633,
+      "sensitivity_at_0": 0.5333333333333333,
+      "specificity_at_0": 0.4482758620689655,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 1.4516753535621467,
+        "or_ci_low": 0.8342667791060518,
+        "or_ci_high": 2.5260041331118335,
+        "p_value": 0.187233393131508,
+        "note": "converged"
+      }
+    }
+  },
+  "gse21138_male_sensitivity": {
+    "n_total": 48,
+    "GA_SVM_Single": {
+      "auc": 0.4809027777777778,
+      "ci": [
+        0.31423611111111116,
+        0.6493489583333332
+      ]
+    },
+    "GA_SVM_Ensemble": {
+      "auc": 0.4340277777777778,
+      "ci": [
+        0.26736111111111116,
+        0.5989583333333333
+      ]
+    },
+    "L2_Ridge": {
+      "auc": 0.4652777777777778,
+      "ci": [
+        0.3003472222222222,
+        0.630251736111111
+      ]
+    },
+    "ElasticNet": {
+      "auc": 0.6302083333333334,
+      "ci": [
+        0.47222222222222227,
+        0.7795572916666665
+      ]
+    }
+  },
+  "gse53987_zero_shot": {
+    "GA_SVM_Single": {
+      "auc": 0.4982456140350877,
+      "ci_low": 0.29824561403508776,
+      "ci_high": 0.7157894736842105,
+      "sensitivity_at_0": 0.9333333333333333,
+      "specificity_at_0": 0.05263157894736842,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 0.9447992993468264,
+        "or_ci_low": 0.45377713362420535,
+        "or_ci_high": 1.967145653455286,
+        "p_value": 0.8793800176187452,
+        "note": "converged"
+      }
+    },
+    "GA_SVM_Ensemble": {
+      "auc": 0.631578947368421,
+      "ci_low": 0.4279824561403509,
+      "ci_high": 0.8280701754385965,
+      "sensitivity_at_0": 0.6666666666666666,
+      "specificity_at_0": 0.631578947368421,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 1.8428389728503183,
+        "or_ci_low": 0.8027655993893763,
+        "or_ci_high": 4.230444705701423,
+        "p_value": 0.14935718606891485,
+        "note": "converged"
+      }
+    },
+    "L2_Ridge": {
+      "auc": 0.6350877192982456,
+      "ci_low": 0.41754385964912283,
+      "ci_high": 0.8421052631578947,
+      "sensitivity_at_0": 0.6666666666666666,
+      "specificity_at_0": 0.47368421052631576,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 2.025165275370406,
+        "or_ci_low": 0.8725888279223263,
+        "or_ci_high": 4.7001454308456605,
+        "p_value": 0.10044678529365691,
+        "note": "converged"
+      }
+    },
+    "ElasticNet": {
+      "auc": 0.6280701754385966,
+      "ci_low": 0.41043859649122805,
+      "ci_high": 0.8175438596491228,
+      "sensitivity_at_0": 0.6666666666666666,
+      "specificity_at_0": 0.47368421052631576,
+      "logistic_regression": {
+        "method": "MLE_Logit",
+        "covariates": [
+          "age",
+          "sex",
+          "pH",
+          "PMI"
+        ],
+        "or_score_z": 2.31500248460784,
+        "or_ci_low": 0.8402092135543158,
+        "or_ci_high": 6.3784548149257105,
+        "p_value": 0.10453039712939442,
+        "note": "converged"
+      }
+    }
+  }
+}

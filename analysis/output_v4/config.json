@@ -1,0 +1,15 @@
+{
+  "QUICK": false,
+  "SEED": 42,
+  "MIN_FEAT": 5,
+  "MAX_FEAT": 20,
+  "LAMBDA": 0.05,
+  "ALPHA_SD": 0.25,
+  "ALPHA_CONF": 0.15,
+  "K_GENE": 150,
+  "R": 5,
+  "POP": 36,
+  "GENS": 25,
+  "BOOT": 2000,
+  "NULL_SETS": 100
+}
